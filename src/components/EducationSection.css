@@ -1,0 +1,136 @@
+.education-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 860px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 18px;
+}
+
+.timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-gradient);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+  flex-shrink: 0;
+}
+
+.timeline-connector {
+  width: 2px;
+  flex-grow: 1;
+  margin-top: 8px;
+  background: linear-gradient(180deg, var(--blue-600), rgba(124, 58, 237, 0.2));
+  border-radius: 999px;
+}
+
+.timeline-card {
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.timeline-card:hover {
+  transform: translateY(-2px);
+  background: var(--bg-surface);
+  border-color: rgba(124, 58, 237, 0.35);
+  box-shadow: var(--shadow-sm);
+}
+
+.timeline-card-top {
+  margin-bottom: 8px;
+}
+
+.timeline-type-badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-gradient-soft);
+  color: var(--purple-700);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.timeline-degree {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.timeline-institution {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--blue-700);
+  margin-bottom: 10px;
+}
+
+.timeline-details {
+  margin: 0 0 14px;
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.timeline-highlights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.timeline-highlight-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.timeline-highlight-item svg {
+  color: var(--blue-600);
+}
+
+@media (max-width: 540px) {
+  .timeline-item {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .timeline-icon-circle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .timeline-card {
+    padding: 18px 16px;
+  }
+}
